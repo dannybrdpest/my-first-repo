@@ -6,6 +6,6 @@ This is my first GitHub repository.
 
 This project is a place to practice using Git and GitHub.
 
-## Getting Startted
+## Getting Started
 
 Clone the repo and start exploring!
